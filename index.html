@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Автосервис</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand" role="banner">
+        <div class="brand-badge">AS</div>
+        Автосервис
+      </div>
+
+      <nav aria-label="Навигация">
+        <button class="nav-btn" data-scroll="#home">Главная</button>
+        <button class="nav-btn" data-scroll="#services">Услуги</button>
+        <button class="nav-btn" data-scroll="#request">Оставить заявку</button>
+        <button class="nav-btn" data-scroll="#contacts">Контакты</button>
+        <button class="nav-btn" data-scroll="#contacts">Где нас найти</button>
+      </nav>
+
+      <div class="header-cta">
+        <a class="phone" href="tel:+33123456789">+33 123 456 789</a>
+        <button class="cta" data-scroll="#request">Записаться</button>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel" aria-label="Мобильное меню">
+    <button class="nav-btn" data-scroll="#home">Главная</button>
+    <button class="nav-btn" data-scroll="#services">Услуги</button>
+    <button class="nav-btn" data-scroll="#request">Оставить заявку</button>
+    <button class="nav-btn" data-scroll="#contacts">Контакты</button>
+    <button class="nav-btn" data-scroll="#contacts">Где нас найти</button>
+    <button class="cta" data-scroll="#request">Записаться</button>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-wrap">
+      <div class="hero-top heading-flash heading-flash--hero" data-heading>
+        <h1>Ремонт и обслуживание авто<br/>быстро и честно</h1>
+        <p>
+          Диагностика, ТО, ремонт двигателя и ходовой. Работаем аккуратно, объясняем что делаем и зачем.
+          Можно записаться онлайн — ответим в ближайшее время.
+        </p>
+      </div>
+
+      <div class="hero-mid">
+        <div class="hero-card">
+          <h3>Что вы получите</h3>
+          <div class="kpi">
+            <div class="box">
+              <div class="num">30–60 мин</div>
+              <div class="lbl">первичная диагностика</div>
+            </div>
+            <div class="box">
+              <div class="num">Прозрачно</div>
+              <div class="lbl">смета до работ</div>
+            </div>
+            <div class="box">
+              <div class="num">Гарантия</div>
+              <div class="lbl">на выполненные работы</div>
+            </div>
+            <div class="box">
+              <div class="num">Запись</div>
+              <div class="lbl">без ожидания</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-actions">
+          <button class="cta" data-scroll="#request">Оставить заявку</button>
+          <button class="ghost" data-scroll="#services">Смотреть услуги</button>
+          <button class="ghost" data-scroll="#contacts">Как нас найти</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <div class="heading-flash" data-heading>
+          <h2>Услуги</h2>
+          <p>Популярные работы. Если нужной услуги нет — всё равно оставьте заявку, уточним и подскажем.</p>
+        </div>
+      </div>
+
+      <div class="section-actions">
+        <button class="cta" data-scroll="#request">Записаться</button>
+      </div>
+
+      <div class="grid services">
+        <div class="card">
+          <h3>Замена масла и ТО</h3>
+          <p>Подбор масла/фильтров, регламентное обслуживание, сброс сервисных интервалов.</p>
+          <span class="pill">ТО</span><span class="pill">Фильтры</span><span class="pill">Жидкости</span>
+        </div>
+        <div class="card">
+          <h3>Диагностика</h3>
+          <p>Компьютерная диагностика, поиск ошибок, проверка датчиков, рекомендации по ремонту.</p>
+          <span class="pill">OBD</span><span class="pill">Ошибки</span><span class="pill">Проверка</span>
+        </div>
+        <div class="card">
+          <h3>Двигатель</h3>
+          <p>Сервис двигателя, устранение течей, замена ремней/цепей, свечей, навесного.</p>
+          <span class="pill">Ремонт</span><span class="pill">Течь</span><span class="pill">ГРМ</span>
+        </div>
+        <div class="card">
+          <h3>Ходовая</h3>
+          <p>Амортизаторы, рычаги, сайлентблоки, ступицы, шумы и вибрации.</p>
+          <span class="pill">Подвеска</span><span class="pill">Стук</span><span class="pill">Вибрация</span>
+        </div>
+        <div class="card">
+          <h3>Тормозная система</h3>
+          <p>Колодки/диски, суппорта, тормозная жидкость, диагностика эффективности торможения.</p>
+          <span class="pill">Колодки</span><span class="pill">Диски</span><span class="pill">Жидкость</span>
+        </div>
+        <div class="card">
+          <h3>Кондиционер</h3>
+          <p>Заправка, поиск утечек, обслуживание системы, проверка компрессора.</p>
+          <span class="pill">Заправка</span><span class="pill">Утечки</span><span class="pill">Сервис</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REQUEST -->
+  <section id="request">
+    <div class="container">
+      <div class="section-title">
+        <div class="heading-flash" data-heading>
+          <h2>Оставить заявку</h2>
+          <p>Заполните форму — мы уточним детали и предложим ближайшее удобное время.</p>
+        </div>
+      </div>
+
+      <div class="card card--wide">
+        <form id="requestForm" novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Например, Вячеслав" autocomplete="name" />
+            <div class="error">Укажите имя (минимум 2 символа).</div>
+          </div>
+
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+33 ..." autocomplete="tel" />
+            <div class="error">Укажите телефон (минимум 7 цифр).</div>
+          </div>
+
+          <div class="field">
+            <label for="service">Услуга</label>
+            <select id="service" name="service">
+              <option value="">Выберите услугу</option>
+              <option>ТО / замена масла</option>
+              <option>Диагностика</option>
+              <option>Двигатель</option>
+              <option>Ходовая</option>
+              <option>Тормоза</option>
+              <option>Кондиционер</option>
+              <option>Другое</option>
+            </select>
+            <div class="error">Выберите услугу.</div>
+          </div>
+
+          <div class="field">
+            <label for="time">Когда удобно</label>
+            <select id="time" name="time">
+              <option>Сегодня / ближайшее время</option>
+              <option>Утро</option>
+              <option>День</option>
+              <option>Вечер</option>
+              <option>Любое</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" placeholder="Марка/модель, год, что беспокоит, когда началось..."></textarea>
+          </div>
+
+          <div class="full form-actions">
+            <button class="cta" type="submit" id="submitBtn">Отправить</button>
+            <span class="hint" id="formHint">Мы не спамим. Свяжемся для подтверждения записи.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section id="contacts">
+    <div class="container">
+      <div class="section-title">
+        <div class="heading-flash" data-heading>
+          <h2>Контакты</h2>
+          <p>г. Ростов-на-Дону, пр. Коммунистический 8/2 — подъезжайте, будем рады.</p>
+        </div>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="card">
+          <div class="contact-row">
+            <div class="contact-ico">☎</div>
+            <div>
+              <div><b>Телефон</b></div>
+              <div><a href="tel:+33123456789">+33 123 456 789</a></div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-ico">📍</div>
+            <div>
+              <div><b>Адрес</b></div>
+              <div>г. Ростов-на-Дону, пр. Коммунистический 8/2</div>
+              <div class="map-link-row">
+                <a class="map-link" href="https://yandex.ru/maps/39/rostov-na-donu/house/kommunisticheskiy_prospekt_8_2/Z0AYcANhQUIFQFptfX5xeXtjYA%3D%3D/" target="_blank" rel="noopener">
+                  Открыть в Яндекс Картах
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-ico">✉</div>
+            <div>
+              <div><b>Email</b></div>
+              <div><a href="mailto:info@mail.com">info@mail.com</a></div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-ico">⏰</div>
+            <div>
+              <div><b>Часы работы</b></div>
+              <div>Пн–Сб: 09:00–19:00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map card" aria-label="Карта">
+          <iframe
+            title="Яндекс Карты — Автосервис"
+            src="https://yandex.ru/map-widget/v1/?ll=39.641872%2C47.208704&z=17&pt=39.641872,47.208704,pm2rdm"
+            frameborder="0"
+            allowfullscreen="true">
+          </iframe>
+          <div class="map-caption">Нажмите на карту, чтобы открыть адрес в Яндекс Картах.</div>
+          <a class="map-overlay" href="https://yandex.ru/maps/39/rostov-na-donu/house/kommunisticheskiy_prospekt_8_2/Z0AYcANhQUIFQFptfX5xeXtjYA%3D%3D/" target="_blank" rel="noopener" aria-label="Открыть в Яндекс Картах"></a>
+        </div>
+      </div>
+
+      <footer class="container">
+        © <span id="year"></span> Автосервис. Все права защищены.
+      </footer>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
